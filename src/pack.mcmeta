@@ -1,6 +1,7 @@
 {
-   "pack":{
-      "pack_format":3,
-      "description":"Cepaless TFC"
-   }
+  "pack": {
+    "pack_format": 34,
+    "supported_formats": [34, 48],
+    "description": "Cepaless TFC"
+  }
 }

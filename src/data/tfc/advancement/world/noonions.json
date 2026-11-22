@@ -1,7 +1,8 @@
 {
+  "parent": "tfc:world/seeds",
   "display": {
     "icon": {
-      "item": "tfc:food/onion"
+      "id": "tfc:food/onion"
     },
     "title": {
       "translate": "advancements.cepaless.world.turnip.title"
@@ -10,14 +11,13 @@
       "translate": "advancements.cepaless.world.turnip.description"
     }
   },
-  "background": "tfc:textures/blocks/stonetypes/dirt/andesite.png",
   "criteria": {
     "turnip": {
-      "trigger": "minecraft:consume_item",
+      "trigger": "minecraft:inventory_changed",
       "conditions": {
         "items": [
           {
-            "item": "tfc:food/onion"
+            "items": "tfc:food/onion"
           }
         ]
       }

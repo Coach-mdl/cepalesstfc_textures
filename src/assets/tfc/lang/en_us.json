@@ -1,0 +1,9 @@
+{
+  "item.tfc.food.onion": "Turnip",
+  "item.tfc.seeds.onion": "Turnip Seeds",
+  "block.tfc.crop.onion": "Turnip",
+  "block.tfc.dead_crop.onion": "Dead Turnip",
+  "block.tfc.wild_crop.onion": "Wild Turnip",
+  "advancements.cepaless.world.turnip.title": "Stupid Onions...",
+  "advancements.cepaless.world.turnip.description": "Find a Turnip."
+}
